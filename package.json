@@ -28,10 +28,10 @@
     "lucide-react": "^0.562.0",
     "moment": "^2.30.1",
     "mysql2": "^3.23.3",
-    "next": "16.1.5",
+    "next": "^16.5.3",
     "node-fetch": "^2.7.0",
-    "react": "19.2.3",
-    "react-dom": "19.2.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "tailwind-merge": "^3.4.0",
     "tailwindcss": "^4"
   }
